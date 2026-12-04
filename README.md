@@ -1,21 +1,31 @@
 # Ahmed Fadlallah
 
-**AI & Machine Learning Engineer · LLMs, RAG, and Computer Vision**
+**AI & ML Engineer | Agentic AI & Generative AI**
 
-I build applications that turn machine learning models into tools people can use. My work spans AI assistants, document search, and image classification, from data preparation and evaluation to building the API or app people interact with.
+## About me
 
-## Selected projects
+I build AI applications that turn models into tools people can use. I studied Computer Science and Engineering at Alamein International University and gained hands-on experience through DEPI, ITI, and NTI. I’m especially interested in making AI assistants useful beyond the demo: grounding answers in data, giving agents the right tools, and tracing what goes wrong.
 
-- **[SouqSmart](https://github.com/ahmedfadlallah1/SouqSmart-DEPI-Graduation-Project)** — An AI shopping assistant for Egyptian shoppers. Compare electronics by specs and verified prices in EGP, and check retailer availability.
-- **[PulmoScan AI](https://github.com/ahmedfadlallah1/PulmoScan-AI-Lung-Cancer-Detection-using-VGG16)** — An educational computer vision project that uses VGG16 transfer learning to classify lung histopathology images.
-- **[RAG Application](https://github.com/ahmedfadlallah1/RAG-Application)** — A document Q&A demo that combines vector search and BM25 to retrieve relevant passages before generating an answer.
+## Featured work
 
-## Technical focus
+### [SouqSmart](https://github.com/ahmedfadlallah1/SouqSmart-DEPI-Graduation-Project) · DEPI Graduation Project
 
-- **Generative AI:** LLMs, AI agents, retrieval-augmented generation, and NLP
-- **Machine learning:** TensorFlow, Keras, scikit-learn, and OpenCV
-- **Application development:** Python, FastAPI, PostgreSQL, and SQL
+An AI shopping assistant for Egyptian shoppers. It helps people find electronics within a budget, compare specs and verified prices in EGP, and check availability at local retailers. The chat supports follow-up questions about the same products, and the project uses Langfuse for request tracing.
 
-I studied Computer Science and Engineering at Alamein International University and completed applied AI and machine learning training through ITI and NTI. SouqSmart is my DEPI capstone project.
+### [PulmoScan AI](https://github.com/ahmedfadlallah1/PulmoScan-AI-Lung-Cancer-Detection-using-VGG16)
+
+An educational computer vision project that uses VGG16 transfer learning to classify lung histopathology images, with a Streamlit interface for exploring model predictions.
+
+## DEPI track · Agentic AI and Generative AI System Developer
+
+The track pairs transformer and LLM fundamentals with hands-on work on prompting, model APIs, and open models. It also covers agents that plan and call tools, memory and retrieval, multi-agent systems, and how to build, deploy, and monitor AI applications. Responsible AI is part of the training, including how to reason about model limitations and the risks of giving agents more autonomy.
+
+## Skills
+
+- **Agentic AI:** Agent planning, tool calling, memory, and multi-agent fundamentals; exploration of OpenClaw.
+- **Generative AI:** Transformers and LLM behavior, debugging, advanced prompting, LLM API integration, and Hugging Face models.
+- **Retrieval & data:** RAG, embeddings, vector and hybrid search, document chunking, citations, PostgreSQL, and SQL.
+- **AI application development:** Python, FastAPI, Streamlit, Docker, and Langfuse tracing.
+- **Machine learning & computer vision:** TensorFlow, Keras, scikit-learn, OpenCV, transfer learning, and model evaluation.
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-fadlallah-5b354426b/)
