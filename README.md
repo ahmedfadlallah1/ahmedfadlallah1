@@ -41,3 +41,5 @@ The track pairs transformer and LLM fundamentals with hands-on work on prompting
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ahmed-fadlallah-5b354426b/)
+
+✉️ [ahmedfadllala79@gmail.com](mailto:ahmedfadllala79@gmail.com)
